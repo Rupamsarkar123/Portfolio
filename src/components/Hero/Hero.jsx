@@ -23,7 +23,7 @@ export const Hero = () => {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/1nL2Sodp3r4LU8FzqQkEdohJQr316YQ8o/view?usp=sharing"
+            href="https://drive.google.com/file/d/1sSY0OkEbK6M304o7tO5I-wjHP_IvWS-A/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.downloadBtn}
@@ -40,6 +40,7 @@ export const Hero = () => {
     </section>
   );
 };
+
 
 
 
