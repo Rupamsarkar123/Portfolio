@@ -23,7 +23,7 @@ export const Hero = () => {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/1sSY0OkEbK6M304o7tO5I-wjHP_IvWS-A/view?usp=sharing"
+            href="https://drive.google.com/file/d/1VPxKRFh4_ykvFsAQ7hKNzGmXQ4F-zJGV/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.downloadBtn}
